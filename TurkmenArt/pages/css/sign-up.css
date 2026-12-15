@@ -1,0 +1,399 @@
+*{
+    text-decoration: none;
+    font-family: "Vazirmatn", sans-serif !important;
+    font-weight: 600;
+}
+.section-full-sign-up {
+    width: 800px;
+    height: 740px;
+    margin: 70px auto;
+    box-shadow: 0 5px 20px rgba(0,0,0,.08);
+    border-radius: 20px;
+    display: flex;
+    flex-direction: row;
+    direction: ltr;
+    align-items: flex-start;
+}
+.sign-up-image-div {
+    width: 300px;
+    height: 100%;
+    flex: 0 0 300px;
+}
+.sign-up-image {
+    width: 300px;
+    height: 100%;
+    border-radius: 20px 0 0 20px;
+    display: block;
+}
+.sign-up-content {
+    width: 500px;
+    height: 740px;
+    display: flex;
+    flex-direction: column;
+    direction: rtl;
+    flex: 0 0 500px;
+}
+.full-div-sign-up {
+    width: 500px;
+    height: 650px;
+    display: flex;
+    flex-direction: column;
+    flex-shrink: 0;
+}
+.full-sign-up-title{
+    display: flex;
+    align-items: center;
+    padding: 15px 70px 0px;
+    gap: 12px;
+}
+.sign-up-svg{
+    display: flex;
+    justify-content: center;
+}
+.user-svg{
+    width: 34px;
+    height: 34px;
+    color: #8B1E1E;
+}
+.space-title{
+    font-size: 24px;
+    color: #8B1E1E;
+}
+.user-title{
+    font-size: 15px;
+    color: #555;
+    font-family: 'Segoe UI', Tahoma, Verdana, sans-serif;
+}
+.sign-up-title{
+    font-size: 28px;
+    color: #8B1E1E;
+    font-family: 'Segoe UI', Tahoma, Verdana, sans-serif;
+}
+.login-div{
+    width: 100%;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 7px;
+}
+.login-title{
+    font-size: 14px;
+    font-family: 'Segoe UI', Tahoma, Verdana, sans-serif;
+    color: #555;
+}
+.login-link{
+    text-decoration: none;
+    font-size: 14px;
+    font-family: 'Segoe UI', Tahoma, Verdana, sans-serif;
+    color: #8B1E1E;
+}
+.full-div-form-name-last-name{
+    width: 100%;
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 7px;
+}
+.full-div-form-name{
+    width: 240px;
+    height: 100px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.title-Name{
+    font-family: 'Segoe UI', Tahoma, Verdana, sans-serif;
+    margin-right: 25px;
+}
+.div-form-name{
+    width: 210px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    border: 1px solid #9e9e9e;
+    border-radius: 7px;
+    margin-right: 20px;
+    transition: .3s;
+}
+.div-form-name:hover{
+    transform: translateY(-1px);
+    box-shadow: 0 8px 20px rgba(0,0,0,.35);
+}
+.name-svg{
+    width: 20px;
+    height: 20px;
+    margin-right: 7px;
+}
+.name-input{
+    width: 180px;
+    height: 30px;
+    border-radius: 7px;
+    border: none;
+    outline: none;
+    font-size: 13px;
+    font-family: 'Segoe UI', Tahoma, Verdana, sans-serif;
+}
+.full-div-form-last-name{
+    width: 240px;
+    height: 100px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.title-last-name{
+    font-family: 'Segoe UI', Tahoma, Verdana, sans-serif;
+    margin-right: 7px;
+}
+.div-form-last-name{
+    width: 210px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    border: 1px solid #9e9e9e;
+    border-radius: 7px;
+    transition: .3s;
+}
+.div-form-last-name:hover{
+    transform: translateY(-1px);
+    box-shadow: 0 8px 20px rgba(0,0,0,.35);
+}
+.last-name-svg{
+    width: 20px;
+    height: 20px;
+    margin-right: 7px;
+}
+.last-name-input{
+    width: 180px;
+    height: 30px;
+    border-radius: 7px;
+    border: none;
+    outline: none;
+    font-size: 13px;
+    font-family: 'Segoe UI', Tahoma, Verdana, sans-serif;
+}
+.full-div-form-phone-number-email-password{
+    width: 439px;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: -15px;
+    margin-right: 25px;
+}
+.title-phone-number{
+    font-family: 'Segoe UI', Tahoma, Verdana, sans-serif;
+}
+.div-form-phone-number{
+    width: 100%;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    border: 1px solid #9e9e9e;
+    border-radius: 7px;
+    transition: .3s;
+}
+.div-form-phone-number:hover{
+    transform: translateY(-1px);
+    box-shadow: 0 8px 20px rgba(0,0,0,.35);
+}
+.phone-number-svg{
+    width: 20px;
+    height: 20px;
+    margin-right: 5px;
+}
+.Phone-number-input{
+    width: 400px;
+    height: 30px;
+    font-size: 13px;
+    font-family: 'Segoe UI', Tahoma, Verdana, sans-serif;
+    border: none;
+    outline: none;
+    border-radius: 7px;
+    margin-right: 5px;
+}
+.title-email{
+    font-family: 'Segoe UI', Tahoma, Verdana, sans-serif;
+}
+.div-form-email{
+    width: 100%;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    border: 1px solid #9e9e9e;
+    border-radius: 7px;
+    transition: .3s;
+}
+.div-form-email:hover{
+    transform: translateY(-1px);
+    box-shadow: 0 8px 20px rgba(0,0,0,.35);
+}
+.email-svg{
+    width: 20px;
+    height: 20px;
+    margin-right: 5px;
+}
+.Email-input{
+    width: 400px;
+    height: 30px;
+    font-size: 13px;
+    font-family: 'Segoe UI', Tahoma, Verdana, sans-serif;
+    border: none;
+    outline: none;
+    border-radius: 7px;
+    margin-right: 5px;
+}
+.title-password{
+    font-family: 'Segoe UI', Tahoma, Verdana, sans-serif;
+}
+.div-form-password{
+    width: 100%;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    border: 1px solid #9e9e9e;
+    border-radius: 7px;
+    transition: .3s;
+}
+.div-form-password:hover{
+    transform: translateY(-1px);
+    box-shadow: 0 8px 20px rgba(0,0,0,.35);
+}
+.password-svg{
+    width: 20px;
+    height: 20px;
+    margin-right: 5px;
+}
+.Password-input{
+    width: 400px;
+    height: 30px;
+    font-size: 13px;
+    font-family: 'Segoe UI', Tahoma, Verdana, sans-serif;
+    border: none;
+    outline: none;
+    border-radius: 7px;
+    margin-right: 5px;
+}
+.title-again-password{
+    font-family: 'Segoe UI', Tahoma, Verdana, sans-serif;
+}
+.div-form-again-password{
+    width: 100%;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    border: 1px solid #9e9e9e;
+    border-radius: 7px;
+    transition: .3s;
+}
+.div-form-again-password:hover{
+    transform: translateY(-1px);
+    box-shadow: 0 8px 20px rgba(0,0,0,.35);
+}
+.again-password-svg{
+    width: 20px;
+    height: 20px;
+    margin-right: 5px;
+}
+.again-Password-input{
+    width: 400px;
+    height: 30px;
+    font-size: 13px;
+    font-family: 'Segoe UI', Tahoma, Verdana, sans-serif;
+    border: none;
+    outline: none;
+    border-radius: 7px;
+    margin-right: 5px;
+}
+.rules-div{
+    width: 100%;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+.rules-input{
+    margin-top: 10px;
+}
+.rules-title{
+    font-family: 'Segoe UI', Tahoma, Verdana, sans-serif;
+}
+.sign-up-button-div{
+    width: 100%;
+    height: 40px;
+    line-height: 40px;
+    text-align: center;
+    border-radius: 7px;
+    margin-top: 10px;
+    background-color: #8B1E1E;
+    transition: .3s;
+}
+.sign-up-button-div:hover{
+    background: #6d1616;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(139,30,30,.35);
+}
+.sign-up-button-link{
+    text-decoration: none;
+    font-family: 'Segoe UI', Tahoma, Verdana, sans-serif;
+    color: #fff;
+    padding: 10px 190px;
+}
+.sign-up-google-facebook{
+    width: 490px;
+    height: 90px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    flex-shrink: 0;
+}
+.sign-up-google{
+    width: 200px;
+    height: 40px;
+    border: 1px solid #9e9e9e;
+    border-radius: 7px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    transition: .3s;
+}
+.sign-up-google:hover{
+    transform: translateY(-1px);
+    box-shadow: 0 8px 20px rgba(0,0,0,.35);
+}
+.title-sign-in-google{
+    text-decoration: none;
+    font-family: 'Segoe UI', Tahoma, Verdana, sans-serif;
+    color: #000;
+}
+.sign-up-google-svg{
+    width: 25px;
+    height: 25px;
+}
+.sign-up-facebook{
+    width: 200px;
+    height: 40px;
+    border: 1px solid #9e9e9e;
+    border-radius: 7px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    transition: .3s;
+}
+.sign-up-facebook:hover{
+    transform: translateY(-1px);
+    box-shadow: 0 8px 20px rgba(0,0,0,.35);
+}
+.title-sign-in-facebook{
+    text-decoration: none;
+    font-family: 'Segoe UI', Tahoma, Verdana, sans-serif;
+    color: #000;
+}
+.sign-up-facebook-svg{
+    width: 25px;
+    height: 25px;
+}
