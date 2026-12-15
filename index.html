@@ -1,13 +1,247 @@
-
 <!DOCTYPE html>
 <html lang="fa" dir="rtl">
 <head>
-  <meta charset="UTF-8">
-  <meta http-equiv="refresh" content="0; url=./TurkmenArt/">
-  <title>TurkmenArt</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TurkmenArt | هنر اصیل ترکمن</title>
+    <meta name="theme-color" content="#641E22">
+    <meta name="description" content="به فروشگاه اینترنتی ترکمن‌آرت خوش آمدید؛ دنیایی از هنر اصیل و صنایع‌دستی ترکمن.">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Vazirmatn', Tahoma, sans-serif;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 25px;
+            overflow: hidden;
+            background:
+                radial-gradient(circle at 15% 15%, #8b3735 0, transparent 35%),
+                radial-gradient(circle at 85% 85%, #351214 0, transparent 40%),
+                #491719;
+            color: #f7ead8;
+        }
+
+        .background-pattern {
+            position: fixed;
+            inset: 0;
+            opacity: .09;
+            pointer-events: none;
+            background-image:
+                repeating-linear-gradient(
+                    45deg,
+                    transparent 0,
+                    transparent 35px,
+                    #e7c48e 36px,
+                    transparent 38px
+                );
+            mask-image: linear-gradient(to bottom, black, transparent);
+        }
+
+        .container {
+            width: 100%;
+            max-width: 720px;
+            position: relative;
+            text-align: center;
+            padding: 65px 35px;
+            border: 1px solid rgba(220, 184, 125, .45);
+            border-radius: 28px;
+            background: linear-gradient(
+                145deg,
+                rgba(255,255,255,.09),
+                rgba(255,255,255,.025)
+            );
+            backdrop-filter: blur(15px);
+            box-shadow: 0 25px 80px rgba(0,0,0,.3);
+            animation: appear 1s ease both;
+        }
+
+        .logo {
+            width: 95px;
+            height: 95px;
+            margin: 0 auto 22px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border: 2px solid #d5b078;
+            border-radius: 50%;
+            color: #e8ca98;
+            font-family: Georgia, serif;
+            font-size: 55px;
+            box-shadow:
+                0 0 0 8px rgba(213,176,120,.08),
+                0 0 35px rgba(213,176,120,.15);
+        }
+
+        .brand {
+            font-family: Georgia, serif;
+            font-size: clamp(30px, 7vw, 46px);
+            letter-spacing: 5px;
+            color: #f0d4a5;
+            direction: ltr;
+        }
+
+        .subtitle {
+            margin-top: 12px;
+            color: #d7b98b;
+            font-size: 14px;
+            letter-spacing: 2px;
+        }
+
+        .line {
+            width: 90px;
+            height: 2px;
+            margin: 30px auto;
+            background: linear-gradient(
+                to right,
+                transparent,
+                #d7b477,
+                transparent
+            );
+        }
+
+        h1 {
+            font-size: clamp(23px, 5vw, 33px);
+            font-weight: 700;
+            line-height: 1.9;
+            color: #fff0dc;
+        }
+
+        .description {
+            max-width: 480px;
+            margin: 15px auto 30px;
+            color: #e2cdb2;
+            font-size: 14px;
+            line-height: 2.3;
+        }
+
+        .enter-button {
+            display: inline-flex;
+            justify-content: center;
+            align-items: center;
+            gap: 10px;
+            padding: 15px 38px;
+            border-radius: 50px;
+            background: linear-gradient(135deg, #e6c795, #c59b5f);
+            color: #501a1c;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 15px;
+            box-shadow: 0 8px 25px rgba(0,0,0,.2);
+            transition: .3s;
+        }
+
+        .enter-button:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 12px 30px rgba(0,0,0,.3);
+        }
+
+        .loading {
+            margin-top: 30px;
+            color: #d9bd94;
+            font-size: 12px;
+        }
+
+        .loader {
+            width: 145px;
+            height: 3px;
+            margin: 15px auto 0;
+            overflow: hidden;
+            border-radius: 10px;
+            background: rgba(255,255,255,.15);
+        }
+
+        .loader span {
+            display: block;
+            height: 100%;
+            width: 40%;
+            background: #e2bd82;
+            border-radius: 10px;
+            animation: loading 1.8s ease-in-out infinite;
+        }
+
+        .footer {
+            margin-top: 38px;
+            color: #bda080;
+            font-size: 11px;
+        }
+
+        @keyframes loading {
+            from { transform: translateX(150%); }
+            to { transform: translateX(-250%); }
+        }
+
+        @keyframes appear {
+            from {
+                opacity: 0;
+                transform: translateY(25px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @media (max-width: 550px) {
+            .container {
+                padding: 50px 20px;
+            }
+
+            .logo {
+                width: 78px;
+                height: 78px;
+                font-size: 45px;
+            }
+
+            .brand {
+                letter-spacing: 3px;
+            }
+
+            .description {
+                font-size: 13px;
+            }
+        }
+    </style>
 </head>
 <body>
-  <p>در حال انتقال به فروشگاه...</p>
-  <a href="./TurkmenArt/">ورود به فروشگاه ترکمن‌آرت</a>
+    <div class="background-pattern"></div>
+    <main class="container">
+        <div class="logo">T</div>
+        <div class="brand">TURKMEN ART</div>
+        <div class="subtitle">هنر اصیل ترکمن</div>
+        <div class="line"></div>
+        <h1>به دنیای هنر ترکمن خوش آمدید</h1>
+        <p class="description">
+            جایی که اصالت، فرهنگ و هنر دست در کنار هم
+            زیبایی‌های ماندگار ترکمن را به تصویر می‌کشند.
+        </p>
+        <a class="enter-button" href="./TurkmenArt/">
+            ورود به فروشگاه
+            <span>←</span>
+        </a>
+        <div class="loading">
+            در حال آماده‌سازی فروشگاه برای شما...
+            <div class="loader">
+                <span></span>
+            </div>
+        </div>
+        <div class="footer">
+            TURKMEN ART · اصالت در هنر، زیبایی در زندگی
+        </div>
+    </main>
+    <script>
+        // انتقال خودکار به فروشگاه پس از 2.5 ثانیه
+        setTimeout(() => {
+            window.location.replace("./TurkmenArt/");
+        }, 2500);
+    </script>
 </body>
 </html>
