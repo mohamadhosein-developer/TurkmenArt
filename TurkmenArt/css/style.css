@@ -1010,7 +1010,6 @@ footer{
         margin-top: -20px;
     }
     .header-form-search{
-        width: 100%;
         height: 30px;
         margin-right: 0px;
     }
@@ -1026,6 +1025,7 @@ footer{
         width: 320px;
         height: 30px;
         font-size: 14px;
+        margin-right: 5px;
     }
     .header-login-card-user-name{
         width: 0%;
@@ -1113,7 +1113,7 @@ footer{
         display: flex;
         justify-content: flex-start;
         gap: 10px;
-        overflow-x: auto;
+        overflow-x: scroll;
         padding: 0px 15px;
     }
     .product{
@@ -1181,16 +1181,13 @@ footer{
         grid-template-columns: repeat(2, 1fr);
         gap: 5px;
     }
-    .collection-image{
-        width: 100%;
-    }
     .collection-title{
-        font-size: 12px;
+        font-size: 10px;
         right: 60px;
         bottom: 50px;
     }
     .collection-paragraf{
-        font-size: 9px;
+        font-size: 7px;
         right: 30px;
         bottom: 38px;
     }
@@ -1268,5 +1265,64 @@ footer{
         font-family: 'Segoe UI', Tahoma, Verdana, sans-serif;
         font-size: 12px;
         text-align: center;
+    }
+}
+@media screen and (max-width: 340px){
+    .header-form-input{
+        width: 240px;
+    }
+    .hero-baner-div{
+        margin-top: -12px;
+    }
+    .hero-baner{
+        height: 130px;
+    }
+    .categories{
+        margin-top: 10px;
+    }
+    .category{
+        width: 50px;
+        height: 50px;
+    }
+    .category-title{
+        font-size: 7px;
+    }
+    .featured-products{
+        margin-top: 0px;
+    }
+    .baner-div{
+        height: 130px;
+        object-fit: cover;
+    }
+    .collection-image{
+        height: 110px;
+    }
+    .collection-title{
+        right: 42px;
+        bottom: 40px;
+    }
+    .collection-paragraf{
+        bottom: 28px;
+    }
+    .view-collection-btn{
+        width: 70px;
+        height: 20px;
+        right: 35px;
+        line-height: 10px;
+    }
+    .view-collection-title{
+        font-size: 6px;
+    }
+    .amazing-discount-page-div{
+        width: 80px;
+    }
+    .products{
+        overflow-x: auto;
+        overflow-y: hidden;
+        scroll-snap-type: x mandatory;
+        scrollbar-width: none;
+    }
+    .mobile-bottom-item-title{
+        font-size: 11px;
     }
 }
