@@ -822,6 +822,10 @@ footer{
     font-family: 'Segoe UI', Tahoma, Verdana, sans-serif;
     color: #fff;
     width: 160px;
+    font-size: 15px;
+}
+.footer-link:hover{
+    transform: translateX(-2px);
 }
 .footer-information-div{
     width: 100%;
