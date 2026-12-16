@@ -1267,7 +1267,7 @@ footer{
         text-align: center;
     }
 }
-@media screen and (max-width: 340px){
+@media screen and (max-width: 450px){
     .header-form-input{
         width: 240px;
     }
